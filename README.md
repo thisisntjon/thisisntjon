@@ -2,21 +2,24 @@
 
 Independent AI researcher and systems developer. Founder of [Simone Systems Research](https://simoneresearch.com).
 
-I build verification engines, approval planes, and evaluation harnesses that keep autonomous AI software grounded in primary evidence.
+I build software with AI coding agents, design the systems and checks, and publish examples you can inspect and reuse.
 
-## Systems & Research
+## Start with something you can use
 
-- **[Consumption Engine](https://simoneresearch.com/product/consumption-engine/)**: Evidence-linked knowledge infrastructure that binds model outputs directly to verifiable source documents. Evaluated across 60 continuous soak cycles and 240 assertions with zero failures. Includes the [public synthetic fixture](https://github.com/thisisntjon/ce-stranger-replay-v1/tree/8374bb6ee93edef37f57f284532d9487d5fd2e2d), [research record](https://github.com/thisisntjon/consumption-demo), and [benchmark results](https://simoneresearch.com/evidence/consumption-results-2026-09-30/).
-- **[BigBoss](https://github.com/thisisntjon/bigboss-approval-plane)** ([v0.1.0](https://github.com/thisisntjon/bigboss-approval-plane/releases/tag/v0.1.0)): Deterministic approval dashboard and immutable decision plane for AI agent execution. Cross-platform CI on Ubuntu and Windows across Python 3.12 and 3.13 with [399 passing tests](https://github.com/thisisntjon/bigboss-approval-plane/actions/runs/35043376854).
-- **[The Council](https://github.com/thisisntjon/thecouncil)**: Multi-model evaluation architecture for cross-examining claims, peer critique, and verifiable synthesis across disparate LLM providers. Includes inspectable examples and an offline test fixture.
-- **[Pokémon TCG Research](https://github.com/thisisntjon/poketcg-research)**: Reinforcement learning architecture and search policy optimization. Implemented a combined counter achieving a measured 19-20 percentage point game-score gain against baseline Alakazam implementations.
-- **[SEED Protocol](https://github.com/thisisntjon/seed-protocol)**: Empirical evaluation methodology separating autonomous agent activity from verifiable engineering progress. In our audit of 1,979 agent fleet commits, 43.2% was documentation churn and only 2.5% altered core logic.
+- **[Try BigBoss](https://simoneresearch.com/developers/#quickstart)** — create an agent approval request, review it in a local dashboard and inspect the saved decision. The sample needs no model-provider keys. [Source and security model](https://github.com/thisisntjon/bigboss-approval-plane).
+- **[Replay the evidence workflow](https://github.com/thisisntjon/ce-stranger-replay-v1)** — run a synthetic Python example that follows a policy correction from three retries to two, refuses stale work and preserves its history. This is a public fixture, not the private Consumption Engine runtime.
+- **[Explore the Voynich Evidence Atlas](https://simoneresearch.com/research/voynich/atlas/)** — examine manuscript images, measured writing patterns and connected sources. The manuscript remains unread; the [research record](https://github.com/thisisntjon/voynich) is available to reuse.
 
-## Engineering Standards
+## More software and research
 
-- **Public Retractions**: Claims are held to strict falsifiability. [The Bus](https://github.com/thisisntjon/thebus) was retired after an evaluation sweep invalidated 17 core architectural assumptions; its retraction ledger remains public.
-- **Human Authority**: I direct all research questions, systems architecture, and verification. AI models assist implementation, testing, and drafting under strict empirical gating against primary evidence.
+- **[The Council](https://github.com/thisisntjon/thecouncil)** — answers, peer critique and claim checking across model providers. A recorded example catches a calculation error the AI peer review missed; an offline fixture demonstrates the workflow.
+- **[Consumption Engine](https://simoneresearch.com/research/consumption-engine/)** — research into keeping sources, corrections and reusable work connected. Read the [dated results](https://simoneresearch.com/evidence/consumption-results-2026-09-30/) and [public research record](https://github.com/thisisntjon/consumption-demo).
+- **[Pokémon TCG research](https://github.com/thisisntjon/poketcg-research)** — inspect the matchup-counter experiments, game records and methods. The seven-opponent panel shows gains against two Alakazam implementations, without an established broader gain.
+- **[SEED protocol](https://github.com/thisisntjon/seed-protocol)** — an inspectable case study and runnable checks for distinguishing recorded activity from verified engineering progress. Whether the protocol improves outcomes remains an open question.
+- **[The Bus archive](https://github.com/thisisntjon/thebus)** — a retired architecture exploration with its decisions and retractions preserved.
 
----
+## How I work
 
-[Website](https://simoneresearch.com) · [Research Writing](https://simoneresearch.com/blog/) · [Evidence Vault](https://simoneresearch.com/evidence/) · [Contact](mailto:jon@simoneresearch.com)
+I choose the research questions, design the systems and check the results. AI coding agents assist implementation, testing and drafting. Public examples link to their code or evidence so others can see what was built and what was measured.
+
+[Website](https://simoneresearch.com) · [Writing](https://simoneresearch.com/blog/) · [Evidence](https://simoneresearch.com/evidence/) · [Technical roles and collaboration](https://simoneresearch.com/contact/#roles-and-projects)
