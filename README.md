@@ -1,45 +1,40 @@
 # Jonathan Simone
 
-Independent AI researcher and systems developer. Founder of [Simone Systems Research](https://simoneresearch.com/).
+**Applied AI, Analytics & CX Systems Builder** · Vancouver, WA (Remote US)
 
-I build software with AI coding agents and study how to preserve useful knowledge, reuse working code and check the results. My work includes playable experiments, tools for agent workflows and source-linked research.
+I build production AI workflows, SQL analytics layers, forecasting services, and deterministic verification checks for customer operations teams.
 
-[Explore the work](https://simoneresearch.com/work/) · [Read the evidence](https://simoneresearch.com/evidence/) · [Get in touch](https://simoneresearch.com/contact/#roles-and-projects)
+**[Employer Showcase & Interactive Demos (simoneresearch.com/hire)](https://simoneresearch.com/hire/)** · **[LinkedIn](https://www.linkedin.com/in/jonathansimone/)**
 
-## Try the work
+---
 
-| Project | What you can do |
-| --- | --- |
-| **[Baldies remake](https://simoneresearch.com/)** | I remade Baldies without its original source code by directing AI coding agents across two prototypes and combining their work. Play the generated-level browser edition and change its rules while it runs. [Method and verification](https://simoneresearch.com/work/baldies/). |
-| **[MusicLab](https://musiclab.simoneresearch.com/)** | Play along with a band, explore styles, shape a tune and choose its sound. Save an editable song or export audio. A free, open-source browser instrument in early release. [Code and contributor guide](https://github.com/thisisntjon/musiclab). |
-| **[Gemfall](https://simoneresearch.com/work/gemfall/)** | Control three builds of a puzzle game together and deliberately create a mismatch. The NES and SNES run in emulators; the N64 pane is a source rebuild. The comparison checks selected game state after each move. |
+## Measured Workplace Systems (Private Employer Code)
 
-[![MusicLab screenshot: the genre wheel, live score, and controls for the tune, sound and bass.](https://raw.githubusercontent.com/thisisntjon/musiclab/main/docs/images/musiclab-jam.webp)](https://musiclab.simoneresearch.com/)
+Because production workplace repositories and customer data stay private, live synthetic-data walkthroughs and architecture notes live at **[simoneresearch.com/hire](https://simoneresearch.com/hire/)**:
 
-*MusicLab, running in the browser.*
+- **Support AI & Knowledge Architecture (USSSA):** Led the Intercom Fin rollout across four structured knowledge bases (140+ articles) and a scripted 10M+ contact migration, reaching **64.2% AI self-service resolution**, **63.6% ticket deflection**, and a **2h 10m median close**. ([Case overview](https://simoneresearch.com/hire/#support-ai))
+- **Queue Forecasting & SQL-Verified Briefings:** Built and ran a Python/SQLite queue forecasting service for 11 months (**10.9% vs 18.4% WMAPE** over a matched 14-day comparison against the incumbent platform) and automated three daily Slack briefings that verified every LLM-drafted number against SQLite before posting. ([Forecasting pattern](https://simoneresearch.com/hire/#forecasting))
+- **AI Quality Evaluation & Fin Governance:** Built a 10-dimension AI quality review workflow on a 95+ table Databricks Unity Catalog SQL layer with drift tracking and human overrides (trained an ops teammate to own weekly reviews), co-led a legacy scripted-rule audit tied to **+5.4pp AI resolution** and **-5.9pp escalations**, and enabled **100 support agents** on Intercom Fin Copilot. ([Governance pattern](https://simoneresearch.com/hire/#governance))
+- **Healthcare & B2B SaaS Foundations:** Built 24/7 HIPAA/PHI-aware Zendesk + Iterable SMS operations at Reperio Health, rebuilt Zendesk queues at Sightbox (Johnson & Johnson Vision) to cut backlog **81%** and first-reply time **46%**, and owned ShopKeep POS's internal B2B SaaS knowledge base and international LMS training.
 
-Baldies was created by Creative Edge Software. My browser edition uses generated levels and project-made art. Its rules are the remake's own tuning; the original campaign is not playable on the site.
+---
 
-## Main research: Consumption Engine
+## Public Clean-IP Code & Verification Systems
 
-**How can AI agents use what a project already knows?**
+All repositories below are personal, clean-IP public projects built outside work hours so technical reviewers can inspect code structure, test discipline, and failure checks directly.
 
-I am investigating ways to keep sources, corrections, reusable code and executable checks connected. The Consumption Engine is in development. Its [research overview](https://simoneresearch.com/research/consumption-engine/) and [current brief](https://simoneresearch.com/evidence/consumption-engine/) distinguish implemented capabilities, measured results and open questions.
+| Repository | What It Proves |
+|---|---|
+| **[bigboss-approval-plane](https://github.com/thisisntjon/bigboss-approval-plane)** | Local-first human approval gate for AI coding harnesses: blocks an AI agent's action until a person approves it, with a persistent SQLite audit trail and MCP facade. |
+| **[fanops-sample](https://github.com/thisisntjon/fanops-sample)** | Synthetic support-operations evidence gate demonstrating grounded replies: an outbound answer ships only when a public help sentence directly supports it. |
+| **[livecodebench-audit-2026](https://github.com/thisisntjon/livecodebench-audit-2026)** | Full-corpus executable audit of LiveCodeBench `code_generation_lite` (`N=1,055`), documenting 47 critical invalidating defects (`4.45%`) and 27 of 53 flaws in the 0%-frontier-solve cohort. |
+| **[fluid-seal](https://github.com/thisisntjon/fluid-seal)** | Zero-dependency, language-agnostic post-build behavioral holdout and knockout verification CLI for Python, Node.js, and GDScript projects. |
+| **[thecouncil](https://github.com/thisisntjon/thecouncil)** | Multi-provider claim verifier (Claude, GPT, Gemini, Grok) where models answer independently, cross-vendor check each claim, and keep unresolved disagreements visible. |
+| **[seed-protocol](https://github.com/thisisntjon/seed-protocol)** | Measurement protocol for agentic software engineering: claims paired with explicit falsifiers, sabotage-tested checks, and git-tracked receipts. |
+| **[ce-stranger-replay-v1](https://github.com/thisisntjon/ce-stranger-replay-v1)** | Public synthetic fixture illustrating source-correction propagation, stale-work refusal, and verifiable replay history. |
 
-You can [run the public synthetic fixture](https://github.com/thisisntjon/ce-stranger-replay-v1) to follow a source correction, refusal of stale work and restored history. That example is separate from the private research runtime. The [progress record](https://simoneresearch.com/evidence/progress/) links the studies and their conditions.
+**Core Stack:** Python, SQL (Databricks Unity Catalog, PostgreSQL, SQLite), Intercom Fin & REST APIs, Zendesk Admin, FastAPI, React/TypeScript, Claude API, MCP, Git/CI, statistical evaluation & forecasting (WAPE/WMAPE, paired bootstrap, ablation discipline).
 
-## Code and research you can inspect
+---
 
-| Project | Focus and public entry point |
-| --- | --- |
-| **[BigBoss](https://github.com/thisisntjon/bigboss-approval-plane)** | A personal working MVP for local agent approvals and saved decisions. [Run the approval sample](https://simoneresearch.com/developers/#quickstart) without model-provider keys; the repository describes its security model and adapter limits. |
-| **[The Council](https://github.com/thisisntjon/thecouncil)** | Multi-provider answers, critique, claim checking and synthesis. Includes recorded examples and an offline fixture; those demonstrations do not establish a general quality improvement. |
-| **[Voynich Evidence Atlas](https://simoneresearch.com/research/voynich/atlas/)** | Explore manuscript images, measured writing patterns and connected sources. The manuscript remains undeciphered. [Research code and record](https://github.com/thisisntjon/voynich). |
-| **[Pokémon TCG research](https://github.com/thisisntjon/poketcg-research)** | Matchup-counter experiments, game records and methods. The seven-opponent panel found gains against two tested Alakazam implementations; broader benefit remains unresolved. |
-| **[SEED protocol](https://github.com/thisisntjon/seed-protocol)** | A public measurement protocol and instrument for distinguishing recorded activity from verified engineering progress. Whether it improves outcomes remains an open question. |
-
-## How I work
-
-I choose the research questions, direct implementation and check the results. AI coding agents assist with code, testing and drafting. I credit upstream work and link the evidence behind claims, including consequential corrections and negative findings.
-
-[Writing](https://simoneresearch.com/blog/) · [Interactive lessons](https://simoneresearch.com/learn/) · [Developer examples](https://simoneresearch.com/developers/) · [The Bus: retired exploration and retraction record](https://github.com/thisisntjon/thebus)
+*Personal Creative & Research Explorations (evening/weekend archive):* [Interactive AI Learning Lab](https://simoneresearch.com/learn/) · [Baldies (1995) Clean-Room Remake](https://simoneresearch.com/work/baldies/) · [MusicLab Browser Instrument](https://github.com/thisisntjon/musiclab) · [Voynich Evidence Atlas](https://simoneresearch.com/research/voynich/atlas/)
