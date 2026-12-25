@@ -1,8 +1,8 @@
 # Jonathan Simone
 
-**Applied AI, Analytics & CX Systems Builder** · Vancouver, WA (Remote US)
+**Senior CX Systems, Data Analytics & Applied AI Specialist** · Vancouver, WA (Remote US)
 
-I build production AI workflows, SQL analytics layers, forecasting services, and deterministic verification checks for customer operations teams.
+I design and run the systems, data, and AI behind customer support so companies resolve more issues accurately and prove what actually works.
 
 **[Employer Showcase & Interactive Demos (simoneresearch.com/hire)](https://simoneresearch.com/hire/)** · **[SQL Reconciliation Audit (/hire/sql-audit)](https://simoneresearch.com/hire/sql-audit/)** · **[Kaggle (#75 / 1,090)](https://www.kaggle.com/jonathansimone)** · **[LinkedIn](https://www.linkedin.com/in/jonathansimone/)**
 
@@ -19,9 +19,9 @@ Because production workplace repositories and customer data stay private, live s
 
 ---
 
-## Public Clean-IP Code & Verification Systems
+## Public Verification Code & Benchmarks
 
-All repositories below are personal, clean-IP public projects built outside work hours so technical reviewers can inspect code structure, test discipline, and failure checks directly.
+All repositories below are personal evening-and-weekend open-source projects built with sample or public data so hiring teams and engineers can inspect code structure, test discipline, and failure checks directly.
 
 | Repository | What It Proves |
 |---|---|
