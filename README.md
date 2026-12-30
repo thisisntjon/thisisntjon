@@ -4,7 +4,7 @@
 
 I design and run the systems, data, and AI behind customer support so companies resolve more issues accurately and prove what actually works.
 
-**[Employer Showcase & Interactive Demos (simoneresearch.com/hire)](https://simoneresearch.com/hire/)** · **[SQL Reconciliation Audit (/hire/sql-audit)](https://simoneresearch.com/hire/sql-audit/)** · **[Kaggle (#75 / 1,090)](https://www.kaggle.com/jonathansimone)** · **[LinkedIn](https://www.linkedin.com/in/jonathansimone/)**
+**[Employer Showcase & Interactive Demos (simoneresearch.com/hire)](https://simoneresearch.com/hire/)** · **[SQL Reconciliation Audit (/hire/sql-audit)](https://simoneresearch.com/hire/sql-audit/)** · **[Kaggle (#29 / 1,261)](https://www.kaggle.com/jonathansimone)** · **[LinkedIn](https://www.linkedin.com/in/jonathansimone/)**
 
 ---
 
@@ -25,7 +25,7 @@ All repositories below are personal evening-and-weekend open-source projects bui
 
 | Repository | What It Proves |
 |---|---|
-| **[Competitive AI on Kaggle (PTCG Arena)](https://www.kaggle.com/jonathansimone)** | Ranked **#75 of 1,090 teams** (top 7%, 1066.4 rating, Dec 2026) in a live Kaggle AI competition with a standalone Python/NumPy agent and paired statistical promotion gates. |
+| **[Competitive AI on Kaggle (PTCG Arena)](https://www.kaggle.com/jonathansimone)** | Ranked **#29 of 1,261 teams** (top 3%, 1111.6 rating, Dec 30, 2026) in a live Kaggle AI competition with a standalone Python/NumPy agent and paired statistical promotion gates. |
 | **[bigboss-approval-plane](https://github.com/thisisntjon/bigboss-approval-plane)** | Local-first human approval gate for AI coding harnesses: blocks an AI agent's action until a person approves it, with a persistent SQLite audit trail and MCP facade. |
 | **[fanops-sample](https://github.com/thisisntjon/fanops-sample)** | Synthetic support-operations evidence gate demonstrating grounded replies: an outbound answer ships only when a public help sentence directly supports it. |
 | **[livecodebench-audit-2026](https://github.com/thisisntjon/livecodebench-audit-2026)** | Full-corpus executable audit of LiveCodeBench `code_generation_lite` (`N=1,055`), documenting 47 critical invalidating defects (`4.45%`) and 27 of 53 flaws in the 0%-frontier-solve cohort. |
